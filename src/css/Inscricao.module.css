@@ -1,0 +1,38 @@
+
+.inscricao {
+  padding: 20px;
+}
+
+.titulo {
+  color: #003366;
+}
+
+.formulario {
+  margin-top: 20px;
+}
+
+.campo {
+  margin-bottom: 15px;
+}
+
+.campo label {
+  display: inline-block;
+  margin-right: 8px;
+}
+
+.campo input {
+  width: 320px;
+}
+
+.campo select {
+  min-width: 180px;
+}
+
+.botao {
+  background-color: #003366;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}

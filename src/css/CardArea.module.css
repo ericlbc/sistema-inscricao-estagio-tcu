@@ -1,0 +1,23 @@
+
+.card {
+  background-color: #f2f2f2;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 15px 0;
+}
+
+.card img {
+  width: 250px;
+  height: 180px;
+  object-fit: contain;
+}
+
+.titulo {
+  color: #003366;
+  margin-top: 0;
+}
+
+.descricao {
+  color: #333333;
+}
