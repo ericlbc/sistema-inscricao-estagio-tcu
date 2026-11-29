@@ -1,7 +1,7 @@
 # Sistema de Inscrição para Estágio em TI – TCU
 
 ## Descrição
-Aplicação web desenvolvida em React, no modelo SPA (Single Page Application), como projeto prático da disciplina Laboratório de Desenvolvimento Web.
+Aplicação web desenvolvida em React, no modelo SPA, como projeto prático da disciplina Laboratório de Desenvolvimento Web.
 
 O sistema apresenta informações sobre áreas de atuação em Tecnologia da Informação e disponibiliza uma interface de inscrição para seleção de estagiários.
 
@@ -33,6 +33,3 @@ O sistema apresenta informações sobre áreas de atuação em Tecnologia da Inf
    npm start
    ```
 3. Acesse `http://localhost:3000`.
-
-## Observação
-Projeto acadêmico desenvolvido para fins didáticos. O formulário e a tabela apresentam interfaces demonstrativas, sem persistência de dados ou integração com banco de dados.
